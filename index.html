@@ -36,6 +36,8 @@
       directionalLight.position.set(5, 10, 5);
       const tankMaterial = new THREE.MeshStandardMaterial({color:0x556b2f});
       const tank = new THREE.Mesh(tankShape, tankMaterial);
+      scene.add(light);
+      scene.add(directionalLight);
       scene.add(tank);
       renderer.setSize(window.innerWidth, window.innerHeight);
       document.body.appendChild(renderer.domElement);
