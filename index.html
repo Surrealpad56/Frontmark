@@ -23,12 +23,6 @@
       clicks += 1;
       displayer.textContent = clicks;
     }
-    function animate() {
-      requestAnimationFrame(animate);
-      tank.rotation.y += 0.12;
-      renderer.render(scene, camera);
-    animate();
-    }
     </script>
     <script>
       const scene = new THREE.Scene();
@@ -43,6 +37,12 @@
       renderer.setSize(window.innerWidth, window.innerHeight);
       document.body.appendChild(renderer.domElement);
       renderer.render(scene, camera);
+      function animate() {
+        tank.rotation.y += 0.12;
+        renderer.render(scene, camera);
+        requestAnimationFrame(animate);
+      }
+      animate();
     </script>
   </body>
 </html>
