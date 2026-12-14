@@ -26,6 +26,7 @@
     function animate() {
       requestAnimationFrame(animate);
       tank.rotation.y += 0.12;
+      renderer.render(scene, camera);
     animate();
     }
     </script>
