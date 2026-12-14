@@ -31,7 +31,10 @@
       camera.position.set(0,2,8);
       const renderer = new THREE.WebGLRenderer();
       const tankShape = new THREE.BoxGeometry(1,1,1);
-      const tankMaterial = new THREE.MeshBasicMaterial({color:0x556b2f});
+      const light = new THREE.AmbientLight(0xFFFFFF, 0.5);
+      const directionalLight = new THREE.DirectionalLight(0xFFFFFF, 0.5);
+      directionalLight.position.set(5, 10, 5);
+      const tankMaterial = new THREE.MeshStandardMaterial({color:0x556b2f});
       const tank = new THREE.Mesh(tankShape, tankMaterial);
       scene.add(tank);
       renderer.setSize(window.innerWidth, window.innerHeight);
