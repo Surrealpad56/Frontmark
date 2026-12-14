@@ -19,15 +19,14 @@
     <script>
     const displayer=document.getElementById("clicksDisplayer")
     let clicks = 0;
-    let tankRX = 0;
     function increaseClicks() {
       clicks += 1;
       displayer.textContent = clicks;
-      tankRX += 0.06;
-      tankRY += 0.06;
-      tank.rotation.y = tankRY;
-      tank.rotation.x = tankRX;
-      renderer.render(scene, camera);
+    }
+    function animate() {
+      requestAnimationFrame(animate);
+      tank.rotation.y += 0.12;
+    animate();
     }
     </script>
     <script>
