@@ -36,9 +36,8 @@
       scene.add(tank);
       renderer.setSize(window.innerWidth, window.innerHeight);
       document.body.appendChild(renderer.domElement);
-      renderer.render(scene, camera);
       function animate() {
-        tank.rotation.y += 0.12;
+        tank.rotation.y += 0.01;
         renderer.render(scene, camera);
         requestAnimationFrame(animate);
       }
