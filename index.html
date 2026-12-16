@@ -13,7 +13,7 @@
     </style>
   </head>
   <body>
-    <h1 id="Logo">Frontmark</h1>
+    <h1 id="Logo">Front</h1><br><h1>mark</h1>
     <button onclick="increaseClicks()">Clique</button>
     <p id="clicksDisplayer">...</p>
     <script>
@@ -41,6 +41,7 @@
       scene.add(tank);
       renderer.setSize(window.innerWidth, window.innerHeight);
       document.body.appendChild(renderer.domElement);
+      
       function animate() {
         tank.rotation.y += 0.01;
         renderer.render(scene, camera);
