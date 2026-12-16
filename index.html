@@ -33,7 +33,9 @@
     const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
     camera.position.set(0, 2, 8);
     const renderer = new THREE.WebGLRenderer();
-    const tankShape = new THREE.BoxGeometry(1, 1, 1);
+    const tankHeight = 0.8;
+    const tankShape = new THREE.BoxGeometry(2, tankHeight, 3);
+    tank.position.y = tankHeight / 2;
     const groundShape = new THREE.PlaneGeometry(50, 50);
     const light = new THREE.AmbientLight(0xFFFFFF, 0.5);
     const directionalLight = new THREE.DirectionalLight(0xFFFFFF, 0.5);
@@ -50,7 +52,6 @@
     scene.add(ground);
     renderer.setSize(window.innerWidth, window.innerHeight);
     document.body.appendChild(renderer.domElement);
-
     function animate() {
       if (keys["ArrowLeft"] || keys["KeyA"]) tank.rotation.y += turnSpeed;
       if (keys["ArrowRight"] || keys["KeyD"]) tank.rotation.y -= turnSpeed;
