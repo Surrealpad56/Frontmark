@@ -63,6 +63,7 @@
         tank.position.x += Math.sin(tank.rotation.y) * speed;
         tank.position.z += Math.cos(tank.rotation.y) * speed;
       }
+      camera.position.x = tank.position.x - 15
       renderer.render(scene, camera);
       requestAnimationFrame(animate);
     }
