@@ -37,9 +37,6 @@
       const groundMaterial = new THREE.MeshStandardMaterial({color:0x557b2f})
       const tank = new THREE.Mesh(tankShape, tankMaterial);
       const ground = new THREE.Mesh(groundShape, groundMaterial);
-      const sky = new THREE.Sky();
-      sky.scale.setScalar(450000);
-      schene.add(sky);
       scene.add(light);
       scene.add(directionalLight);
       scene.add(tank);
