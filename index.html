@@ -35,7 +35,6 @@
     const renderer = new THREE.WebGLRenderer();
     const tankHeight = 0.8;
     const tankShape = new THREE.BoxGeometry(2, tankHeight, 3);
-    tank.position.y = tankHeight / 2;
     const groundShape = new THREE.PlaneGeometry(50, 50);
     const light = new THREE.AmbientLight(0xFFFFFF, 0.5);
     const directionalLight = new THREE.DirectionalLight(0xFFFFFF, 0.5);
@@ -48,7 +47,7 @@
     scene.add(directionalLight);
     scene.add(tank);
     ground.rotation.x = -Math.PI / 2;
-    tank.position.y = 0.5;
+    tank.position.y = tankHeight / 2;
     scene.add(ground);
     renderer.setSize(window.innerWidth, window.innerHeight);
     document.body.appendChild(renderer.domElement);
